@@ -1,1 +1,19 @@
-Welcome to the CoreAuthDemystified wiki!
+This is the source code for the excellent article by David McCullough.  
+The article is here: https://digitalmccullough.com/posts/aspnetcore-auth-system-demystified.html  
+The local copy is here: [ASP.NET Core 2.0 Auth Demystified](https://github.com/yallie/CoreAuthDemystified/wiki/ASP.NET-Core-2.0-Authentication-and-Authorization-System-Demystified).
+
+I've modified the source code to run on .NET Framework 4.6.2.  
+Removed the all-in-one dependency Microsoft.AspNetCore.All, which doesn't support .NET 4.6.2.  
+Added the required Nuget packages one-by-one, enabled console logging and using Kestrel host.  
+
+The code uses the following Nuget packages:
+
+* Microsoft.AspNetCore.Authentication.Cookies
+* Microsoft.AspNetCore.Diagnostics
+* Microsoft.AspNetCore.Hosting
+* Microsoft.AspNetCore.Mvc
+* Microsoft.AspNetCore.Server.Kestrel
+* Microsoft.AspNetCore.Server.Kestrel.Https
+* Microsoft.AspNetCore.StaticFiles
+* Microsoft.Extensions.Logging.Console
+* Microsoft.VisualStudio.Web.BrowserLink
