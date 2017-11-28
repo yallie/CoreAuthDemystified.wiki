@@ -17,3 +17,7 @@ The code uses the following Nuget packages:
 * Microsoft.AspNetCore.StaticFiles
 * Microsoft.Extensions.Logging.Console
 * Microsoft.VisualStudio.Web.BrowserLink
+
+## Authentication and Authorization Flow
+
+![Auth Flow Illustration](https://cdn.rawgit.com/yallie/CoreAuthDemystified/master/aspnetcore-auth-system-demystified_auth-flow.svg)
