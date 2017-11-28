@@ -1,5 +1,5 @@
 This is the source code for the excellent article by David McCullough.  
-The original article is here: [ASP.NET Core 2.0 Auth Demystified](https://digitalmccullough.com/posts/aspnetcore-auth-system-demystified.html).  
+The original article is here: [ASP.NET Core 2.0 Auth System Demystified](https://digitalmccullough.com/posts/aspnetcore-auth-system-demystified.html).  
 
 I've modified the source code to run on .NET Framework 4.6.2.  
 Removed the all-in-one dependency Microsoft.AspNetCore.All, which doesn't support .NET 4.6.2.  
@@ -21,4 +21,4 @@ The code uses the following Nuget packages:
 
 ![Auth Flow Illustration](https://cdn.rawgit.com/yallie/CoreAuthDemystified/master/aspnetcore-auth-system-demystified_auth-flow.svg)
 
-The local copy of the article is here: [ASP.NET Core 2.0 Auth Demystified](https://github.com/yallie/CoreAuthDemystified/wiki/ASP.NET-Core-2.0-Authentication-and-Authorization-System-Demystified).
+The local copy of the article is here: [ASP.NET Core 2.0 Auth System Demystified](https://github.com/yallie/CoreAuthDemystified/wiki/ASP.NET-Core-2.0-Authentication-and-Authorization-System-Demystified).
